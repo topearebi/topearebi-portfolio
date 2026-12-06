@@ -3,6 +3,8 @@ layout: post
 type: case-study
 title: "Finding the Underserved Buyer: A Retail Service and Onboarding Redesign at Cutstruct"
 description: "Case study: how customer research and competitor analysis led to a retail service for smaller construction buyers and an automated onboarding flow, alongside a platform rebuild that nearly doubled revenue in a quarter."
+order: 2
+flagship: true
 date: 2026-12-06 09:00:00 -0000
 categories: [product-management, product-strategy, marketplace]
 ---
@@ -79,5 +81,5 @@ Good decisions rest on evidence that agrees across sources, and where sources co
 
 ## Related
 
- * Previous: [Rebuilding a Construction Marketplace in 90 Days](/writing/cutstruct-platform-rebuild/)
- * Other work: [Readover](/writing/readover/), [Reflex](/writing/reflex/), [Rally](/writing/rally/), [Hub](/writing/hub/)
+ * Previous: [Rebuilding a Construction Marketplace in 90 Days](/work/cutstruct-platform-rebuild/)
+ * Other work: [Readover](/projects/readover/), [Reflex](/projects/reflex/), [Rally](/projects/rally/), [Hub](/projects/hub/)

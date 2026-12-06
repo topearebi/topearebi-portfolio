@@ -1,8 +1,9 @@
 ---
 layout: post
-type: case-study
+type: project
 title: "Reflex: Rapid Recall Drills, Rebuilt After Over-Engineering"
 description: "Case study: a language recall app that went through three architectures in ten months, what I learned about directing AI agents on heavy stacks, and why passing tests did not mean working software."
+order: 2
 date: 2026-12-06 09:00:00 -0000
 categories: [ai-product, product-management, pwa]
 ---
@@ -82,4 +83,4 @@ There is also a spreadsheet-style deck editor, GitHub sync with merging, and a s
 ## Links
 
  * Live app: [reflex.topearebi.com](https://reflex.topearebi.com)
- * Related: [Readover](/writing/readover/), [Rally](/writing/rally/), [Hub](/writing/hub/)
+ * Related: [Readover](/projects/readover/), [Rally](/projects/rally/), [Hub](/projects/hub/)

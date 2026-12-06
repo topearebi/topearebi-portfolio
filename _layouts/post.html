@@ -6,11 +6,13 @@ layout: default
     <header class="post-header">
         <span class="entry-type entry-type--{{ page.type }}">{{ t.label | default: page.type }}</span>
         <h1 class="post-title">{{ page.title }}</h1>
+        {% if page.collection == 'posts' %}
         <p class="post-meta">
             <time datetime="{{ page.date | date_to_xmlschema }}">
                 {{ page.date | date: "%d %b %Y" }}
             </time>
         </p>
+        {% endif %}
     </header>
 
     <div class="post-content">
@@ -20,7 +22,7 @@ layout: default
     {% if page.categories.size > 0 %}
     <div class="card-tags post-tags">
         {% for category in page.categories %}
-        <a href="{{ '/topics/#' | append: category | relative_url }}" class="post-tag">{{ category }}</a>
+        {% if page.collection == 'posts' %}<a href="{{ '/topics/#' | append: category | relative_url }}" class="post-tag">{{ category }}</a>{% else %}<span class="post-tag">{{ category }}</span>{% endif %}
         {% endfor %}
     </div>
     {% endif %}
@@ -42,7 +44,13 @@ layout: default
         </div>
 
         <div class="post-nav-back">
-            <a href="{{ '/writing/' | relative_url }}" class="post-tag">&uarr; All Field Notes</a>
+            {% if page.collection == 'work' %}
+            <a href="{{ '/work/' | relative_url }}" class="post-tag">&uarr; All work</a>
+            {% elsif page.collection == 'projects' %}
+            <a href="{{ '/projects/' | relative_url }}" class="post-tag">&uarr; All projects</a>
+            {% else %}
+            <a href="{{ '/writing/' | relative_url }}" class="post-tag">&uarr; All writing</a>
+            {% endif %}
         </div>
     </nav>
 </article>

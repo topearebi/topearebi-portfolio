@@ -1,5 +1,5 @@
 title: Temitope Fariu-Arebi
-description: "Delivery and programme manager specialising in enterprise digital transformation, PMO governance, and high-stakes software delivery. UK-based."
+description: "Product and project manager who builds with AI. Marketplaces, edtech and enterprise digital transformation. UK-based."
 url: "https://topearebi.com"
 baseurl: ""
 
@@ -12,6 +12,7 @@ highlighter: rouge
 plugins:
   - jekyll-sitemap
   - jekyll-feed
+  - jekyll-paginate
 
 kramdown:
   syntax_highlighter_opts:
@@ -30,6 +31,16 @@ paginate_path: "/writing/page:num/"
 # Editorial Control
 excerpt_separator: ''
 
+# Collections: career case studies (_work) and AI-assisted products (_projects).
+# Writing (essays and notes) stays in _posts.
+collections:
+  work:
+    output: true
+    permalink: /work/:name/
+  projects:
+    output: true
+    permalink: /projects/:name/
+
 # Post types — single source of truth for labels and CTA wording.
 # `type` in a post's front matter keys into this map.
 post_types:
@@ -42,6 +53,9 @@ post_types:
   note:
     label: "Note"
     cta: "Read note"
+  project:
+    label: "Project"
+    cta: "Read project"
 
 # Defaults: every post is an essay unless it declares otherwise.
 defaults:
@@ -51,3 +65,15 @@ defaults:
     values:
       type: "essay"
       permalink: /writing/:slug/
+  - scope:
+      path: ""
+      type: "work"
+    values:
+      layout: "post"
+      type: "case-study"
+  - scope:
+      path: ""
+      type: "projects"
+    values:
+      layout: "post"
+      type: "project"

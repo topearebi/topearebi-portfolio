@@ -2,6 +2,7 @@
 layout: post
 type: case-study
 title: "Modernising HR Infrastructure: The Employee Records Digitisation Project"
+order: 9
 date: 2020-09-30 09:00:00 -0000
 categories: [data-modelling, operations]
 permalink: /writing/eko-hotels-digitisation/

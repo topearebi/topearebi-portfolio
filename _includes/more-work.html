@@ -1,0 +1,15 @@
+<section class="more-work">
+    <h3>More work</h3>
+    <ul class="more-work-list">
+        {% for item in site.data.more_work %}
+        <li class="more-work-item">
+            <div class="more-work-head">
+                <strong>{% if item.url %}<a href="{{ item.url | relative_url }}">{{ item.title }}</a>{% else %}{{ item.title }}{% endif %}</strong>
+                <span class="more-work-sector">{{ item.sector }}</span>
+            </div>
+            <span class="role-tag">{{ item.role }}</span>
+            <p>{{ item.outcome }}</p>
+        </li>
+        {% endfor %}
+    </ul>
+</section>

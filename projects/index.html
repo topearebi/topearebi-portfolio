@@ -1,0 +1,30 @@
+---
+layout: default
+title: Projects
+description: "Products I specify and direct AI coding tools to build: Readover, Reflex, Rally and Hub. Personal projects, not employer work."
+---
+<div class="page-container">
+    <header class="writing-intro">
+        <h1 class="page-title">Projects</h1>
+        <p class="lead-text">
+            Alongside my career work, I build my own products with AI coding tools. I write the specs and rules, review what the agents produce and decide what ships. These are personal projects, not employer work, and each page says what it has and has not been tested with. My MSc research was on AI knowledge management systems.
+        </p>
+    </header>
+
+    <section class="writing-list">
+        {% assign apps = site.projects | sort: "order" %}
+        {% for post in apps %}
+        <article class="entry">
+            <div class="entry-head">
+                <span class="entry-type entry-type--project">Project</span>
+            </div>
+            <h2 class="entry-title"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+            {% assign d = post.description | remove: "Case study: " %}
+            <p class="entry-excerpt">{{ d | slice: 0 | upcase }}{{ d | slice: 1, 400 }}</p>
+            <div class="entry-foot">
+                <a href="{{ post.url | relative_url }}" class="case-study-link">Read project &rarr;</a>
+            </div>
+        </article>
+        {% endfor %}
+    </section>
+</div>

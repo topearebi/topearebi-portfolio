@@ -1,8 +1,9 @@
 ---
 layout: post
-type: case-study
+type: project
 title: "Rally: A Focus Timer for Working Alongside Friends, Without a Server"
 description: "Case study: a body-doubling focus timer designed with ADHD in mind, and how a product that started with a server ended up needing none."
+order: 3
 date: 2026-12-06 09:00:00 -0000
 categories: [ai-product, product-management, pwa]
 ---
@@ -77,4 +78,4 @@ Unlike Readover, Reflex and Hub, this repository has no specs, agent rule files 
 ## Links
 
  * Live app: [rally.topearebi.com](https://rally.topearebi.com)
- * Related: [Readover](/writing/readover/), [Reflex](/writing/reflex/), [Hub](/writing/hub/)
+ * Related: [Readover](/projects/readover/), [Reflex](/projects/reflex/), [Hub](/projects/hub/)

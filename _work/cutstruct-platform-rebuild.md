@@ -3,6 +3,8 @@ layout: post
 type: case-study
 title: "Rebuilding a Construction Marketplace in 90 Days: Delivery Under Pressure at Cutstruct"
 description: "Case study: how I took a pre-seed construction marketplace from a year-long first version to a usable second version in three months, after the product manager left mid-build, by owning product and delivery together and replanning into gated phases."
+order: 1
+flagship: true
 date: 2026-12-06 09:00:00 -0000
 categories: [product-management, delivery, marketplace]
 ---
@@ -52,7 +54,7 @@ For the budget, I managed up to £500,000 of IT spend and kept forecasts within 
 ## Results
 
  * **An MVP in three weeks** and **a usable version 2 within three months**, against about a year for version 1.
- * **A platform that supported Cutstruct's place in Techstars Toronto '23**, alongside the company's new retail service (covered in the [next case study](/writing/cutstruct-retail-onboarding/)).
+ * **A platform that supported Cutstruct's place in Techstars Toronto '23**, alongside the company's new retail service (covered in the [next case study](/work/cutstruct-retail-onboarding/)).
  * **Phased releases with review gates**, so the most valuable features reached customers first and leaders could check progress at set points.
 
 I have not claimed the revenue and user growth in this study. That growth came from version 2 together with a separate retail service, so I cover it where I can show what each part contributed.
@@ -71,5 +73,5 @@ The 90 days were not met by working longer. They were met by seeing problems ear
 
 ## Related
 
- * Next: [Finding the Underserved Buyer: A Retail Service and Onboarding Redesign](/writing/cutstruct-retail-onboarding/)
- * Other work: [Readover](/writing/readover/), [Reflex](/writing/reflex/), [Rally](/writing/rally/), [Hub](/writing/hub/)
+ * Next: [Finding the Underserved Buyer: A Retail Service and Onboarding Redesign](/work/cutstruct-retail-onboarding/)
+ * Other work: [Readover](/projects/readover/), [Reflex](/projects/reflex/), [Rally](/projects/rally/), [Hub](/projects/hub/)

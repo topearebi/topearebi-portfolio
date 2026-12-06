@@ -1,8 +1,9 @@
 ---
 layout: post
-type: case-study
+type: project
 title: "Readover: A Notes App Built for Re-Reading, Not Writing"
 description: "Case study: how I took a note-resurfacing PWA through four versions, a post-mortem and a rewrite, directing AI tools with specs and audits, and decided not to add AI summaries."
+order: 1
 date: 2026-12-06 09:00:00 -0000
 categories: [ai-product, product-management, pwa]
 ---
@@ -88,4 +89,4 @@ I have not added AI summaries. In my own backlog I wrote that I could not see ho
 ## Links
 
  * Live app: [readover.topearebi.com](https://readover.topearebi.com)
- * Related: [Reflex](/writing/reflex/), [Rally](/writing/rally/), [Hub](/writing/hub/)
+ * Related: [Reflex](/projects/reflex/), [Rally](/projects/rally/), [Hub](/projects/hub/)

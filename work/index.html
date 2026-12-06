@@ -1,0 +1,32 @@
+---
+layout: default
+title: Work
+description: "Career case studies: product and delivery work in marketplaces, education technology and enterprise digital transformation."
+---
+<div class="page-container">
+    <header class="writing-intro">
+        <h1 class="page-title">Work</h1>
+        <p class="lead-text">
+            Product and delivery work from a Techstars-backed startup, an engineering academy and a £4M+ university digital portfolio. Each study states what I owned, what the numbers show and where they stop.
+        </p>
+    </header>
+
+    <section class="writing-list">
+        {% assign studies = site.work | where: "flagship", true | sort: "order" %}
+        {% for post in studies %}
+        <article class="entry">
+            <div class="entry-head">
+                <span class="entry-type entry-type--case-study">Case Study</span>
+            </div>
+            <h2 class="entry-title"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+            {% assign d = post.description | remove: "Case study: " %}
+            <p class="entry-excerpt">{{ d | slice: 0 | upcase }}{{ d | slice: 1, 400 }}</p>
+            <div class="entry-foot">
+                <a href="{{ post.url | relative_url }}" class="case-study-link">Read case study &rarr;</a>
+            </div>
+        </article>
+        {% endfor %}
+    </section>
+
+    {% include more-work.html %}
+</div>
