@@ -1,40 +1,37 @@
 ---
 layout: page
 title: About
-description: "Temitope Fariu-Arebi is a UK-based delivery and programme manager and systems thinker, leading enterprise digital transformations across higher education, construction tech, and high-growth startups."
+description: "Temitope Fariu-Arebi is a UK-based product and project manager who builds with AI, with a record in marketplaces, education technology and enterprise delivery."
 permalink: /about/
 ---
 
-At my core, I am a problem chaser. I have always pursued hard problems rather than streamlined career paths. My natural disposition as a systems thinker makes it easy for me to apply first-principles thinking and structured problem solving across a wide array of fields. My professional career is defined by leading complex digital transformations and owning enterprise delivery and governance — but that same drive for optimisation, structure, and continuous improvement bleeds into every aspect of my life.
+I am a product and project manager. I take digital products and programmes from a messy problem to a live service, and I am looking for senior product and project management roles in technology, especially property-technology marketplaces, education technology, fintech and AI.
 
-I lead delivery the way I think: end to end. I am accountable for outcomes, I advise the people who make the decisions, and I am primarily driven by the goal of making people's lives easier through efficiency — whether I am de-risking a multi-million-pound programme, writing a board report, or designing user-centric software requirements.
+### What I have done
 
-Over the past several years I have directed digital transformations across higher education, construction technology, and high-growth startups — governing multi-million-pound portfolios at the University of Salford, rebuilding a venture-backed SaaS platform into a Techstars '23 company, and launching products that captured real market share at Decagon Institute. I hold a PRINCE2 Practitioner certification, an MSc in Managing Innovation & Information Technology, and an MSc in Human Resource Management, alongside Scrum Master and Product Owner credentials.
+* **Cutstruct (Techstars Toronto '23).** I led a team of 11 to rebuild a construction marketplace's platform in 90 days, and led the customer research behind its retail service. The company has since won awards and recognition, captured real market share against competitors, and is today one of the leading property-technology marketplaces in Nigeria. That is the company's achievement over a longer period than my time there.
+* **University of Salford.** As IT Delivery Manager, I owned delivery of workstreams within a £4M+ digital portfolio, including a timetabling migration that went live on time with the budget finishing on target, and a reporting framework that other programmes adopted.
+* **Decagon Institute.** I trained 100+ engineers to deliver MVPs and wrote the delivery playbook that became the programme's official guide.
+* **Now.** I work on a government estates programme.
 
-### How I Can Help
+My detailed case studies are under [Work]({{ '/work/' | relative_url }}).
 
-I am currently open to senior delivery, product, and programme leadership roles, and I also take on a small number of engagements beyond full-time work:
+### How I work
 
-* **Delivery & Programme Leadership** — owning the delivery of complex, high-stakes transformation programmes end to end.
-* **Advisory & Consulting** — helping organisations navigate infrastructure modernisation, delivery governance, and the risks that decide whether complex programmes succeed.
-* **Mentorship** — coaching university students and early-career professionals moving into project management, business analysis, and product.
-* **Speaking** — keynotes and talks on delivery, ways of working, and self-directed learning.
+* **I decide with evidence.** Before recommending a retail service, I ran 50+ customer interviews and analysed six competitors, and checked the findings against product analytics.
+* **I make scope and trade-offs visible.** I replace "everything at once" with phased releases and review gates, and I turn "MVP" into a minimum valuable product that everyone can agree on.
+* **I report to prompt a decision.** My reporting shows cause and impact and says what is needed from whom, so escalation is quick.
 
-If any of these fit what you are working on, the [contact page](/contact/) has the best way to reach me.
+### Building with AI
 
-### Beyond the Work
+I specify and direct AI coding tools to build my own products, and I review what they produce. You can see four of them under [Projects]({{ '/projects/' | relative_url }}). My MSc research was on AI knowledge management systems, and it is an area I intend to keep researching.
 
-I believe in minimising decision fatigue to maximise execution. Whether it is applying a uniform wardrobe strategy for daily commutes or engineering my own personal digital infrastructure, I am constantly looking for ways to build resilient, high-leverage systems. That same instinct shapes how I spend my time outside of work, which is structured around physical endurance, language, and technology.
+### Credentials
 
-* **Athletics & Physical Discipline:** I maintain a high-intensity training regime — calisthenics, indoor bouldering, and 5k Parkruns. I view physical training, specifically time under tension and aerobic endurance, as the foundational bedrock for professional stamina.
-* **Linguistics & Co-Learning:** I am a dedicated polyglot. Beyond native fluency in English and Yoruba, I am training toward HSK 3 in Mandarin and a B2 level in French. I also incorporate bilingual environmental labelling at home to raise my daughter in a multilingual ecosystem.
-* **Self-Hosting & Homelab Infrastructure:** I prefer to own my digital footprint. I run a self-hosted VPS environment using Docker, Tailscale, and Caddy — building and troubleshooting my own server infrastructure to host utility and media applications, and to keep my technical skills sharp outside of the boardroom.
-* **Literature:** I curate a meticulously organised cold-storage digital library, focused on tracking down and reading the best books in the world across the many disciplines of human life.
+MSc Managing Innovation and Information Technology (Distinction, University of Salford) · MSc Industrial Relations and Personnel Management (University of Lagos) · PRINCE2 Practitioner · Scrum Master and Scrum Product Owner.
 
-### Mentorship
+### Beyond work
 
-I firmly believe in lowering the barrier to entry for the next generation of strategists. I actively provide professional mentorship and tutoring in Project Management, Business Analysis, and Economics for university students and early-career professionals navigating their first major transitions.
+I am a native English and Yoruba speaker, learning Mandarin and French. I run a self-hosted server for my own projects, I do Parkruns and indoor bouldering, and I mentor early-career people in project management and business analysis. I also write reflective essays at <a href="https://thoughtfood.substack.com/" target="_blank" rel="noopener">Thoughtfood</a>.
 
-### Thoughtfood
-
-I write a series of reflective essays on philosophy, personal development, and the nature of human existence over at <a href="https://thoughtfood.substack.com/" target="_blank" rel="noopener">Thoughtfood</a>.
+<p><a href="{{ '/assets/TemitopeArebiCV.pdf' | relative_url }}" class="case-study-link" download>Download my CV (PDF) &rarr;</a> &nbsp; <a href="{{ '/contact/' | relative_url }}" class="case-study-link">Get in touch &rarr;</a></p>

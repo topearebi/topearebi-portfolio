@@ -11,7 +11,7 @@ categories: [delivery, data-migration, higher-education]
 
  * **Project Type:** System replacement and data migration within a digital transformation portfolio
  * **Organization:** University of Salford, Digital IT & Change Delivery
- * **My Role:** Delivery manager for the Timetabling Replacement workstream, within a £4M+ digital portfolio. I reported to the Programme Manager and had no line authority over the architects, schools or supplier, so I worked through plans, options and evidence.
+ * **My Role:** IT Delivery Manager, owning delivery of the Timetabling Replacement workstream within a £4M+ digital portfolio. I reported to the Programme Manager and had no line authority over the architects, schools or supplier, so I worked through plans, options and evidence.
  * **Timeline:** During my role at Salford, January 2025 to July 2026
  * **Programme:** Timetabling Replacement (TimeEdit), a programme of over £2M, serving four academic schools and 25,000+ staff and students
  * **Tools:** MS Project, RAID logs, programme board packs, purchase orders and monthly spend reporting
@@ -75,7 +75,7 @@ Finance held the budget. My part was day-to-day spend control: I challenged supp
 
 ## What I owned, and what I did not
 
-I owned the plan, the options and trade-offs, the negotiation of the migration window, the dependency and risk tracking, the plan for the second phase, and day-to-day spend control and reporting (finance held the budget itself). The architects designed the data transformation, subject experts in the schools built and checked the mapping, and the supplier configured TimeEdit. I did not build any of it. I made sure the right people had a clear plan, the risks were visible, and decisions were made with the trade-offs in front of them.
+I owned delivery of the workstream: the plan, the options and trade-offs, the negotiation of the migration window, the dependency and risk tracking, the plan for the second phase, and day-to-day spend control and reporting (finance held the budget itself). The architects designed the data transformation, subject experts in the schools built and checked the mapping, and the supplier configured TimeEdit. I did not build any of it. I made sure the right people had a clear plan, the risks were visible, and decisions were made with the trade-offs in front of them.
 
 ## Limits of this study
 

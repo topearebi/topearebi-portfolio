@@ -11,7 +11,7 @@ categories: [governance, reporting, higher-education]
 
  * **Project Type:** Programme governance and executive reporting framework
  * **Organization:** University of Salford, Digital IT & Change Delivery
- * **My Role:** Delivery manager. I designed and led the framework, within a team of 20+ and with no line authority over the workstream leads who used it.
+ * **My Role:** IT Delivery Manager. I owned delivery of my own workstreams, and designed and led the reporting framework used across the portfolio, within a team of 20+.
  * **Timeline:** From January 2025, during my role at Salford (to July 2026)
  * **Portfolio:** £4M+ digital transformation portfolio serving 25,000+ staff and students
  * **Tools:** MS Project, ServiceNow, Power BI
@@ -53,7 +53,6 @@ The framework followed four principles.
  * **Clearer asks.** Programme managers and executives now saw exactly what delivery managers needed from them, and why it mattered, in every update.
  * **Faster escalation and clearer decisions.** Because each issue arrived with its cause and impact, it could be escalated without a round of clarifying questions. Meetings could focus on decisions, not on reading through progress.
  * **Adoption beyond the portfolio.** Other strategic programmes adopted the reporting standard, and my remit widened as a result.
- * **A function that outlasts me.** With my mentor, I defined a programme framework, KPIs and a structure for the Programme Coordinator function, so the way of working did not depend on one person.
 
 ## What I owned, and what I did not
 

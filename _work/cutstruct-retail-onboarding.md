@@ -62,7 +62,8 @@ I led the redesign with designers and developers. Onboarding moved from weeks of
 
  * **Weekly transaction value grew from ₦3–5m to nearly ₦20m**, and **revenue nearly doubled in one quarter**.
  * **Within seven to nine months, orders placed through the platform overtook manual entries.**
- * **Active users grew from about 300 to about 750.** Customers who had taken part in regular testing and interviews already knew the system at launch and kept returning.
+ * **Active users grew from about 300 to about 750.** Customers who had taken part in regular testing and interviews already knew the system at launch and kept returning, and users kept growing as features and integrations were added.
+ * **Real market share against competitors.** Cutstruct captured a real share of its market while competitors were active. I do not quote a market-share figure here.
  * **A new income stream and a wider audience** for the company, which formed part of the case that supported Cutstruct's place in Techstars Toronto '23.
 
 ## What I owned, and the limits of these numbers
