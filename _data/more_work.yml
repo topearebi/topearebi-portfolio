@@ -1,9 +1,10 @@
 # Career work without a full case study yet (or with a short one).
 # Shown on the home page and the Work page. Add `url:` when a study is published.
-- title: "PMO reporting framework for a £4M+ digital portfolio"
+- title: "From status summaries to decisions: a reporting framework for a £4M+ portfolio"
   role: "Delivery Manager · University of Salford"
   sector: "Higher education"
-  outcome: "A single live view of the portfolio for executives, and a reporting standard that other strategic programmes adopted."
+  outcome: "Action-based reporting showing cause and impact, so executives saw what was needed from them. Other strategic programmes adopted the standard."
+  url: "/work/salford-pmo-reporting-framework/"
 - title: "Standardising an engineering academy's delivery programme"
   role: "Product Manager · Decagon Institute"
   sector: "Edtech"
