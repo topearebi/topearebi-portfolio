@@ -7,6 +7,8 @@ order: 3
 flagship: true
 date: 2026-12-06 09:00:00 -0000
 categories: [delivery, data-migration, higher-education]
+redirect_from:
+  - /writing/ttr-system/
 ---
 
  * **Project Type:** System replacement and data migration within a digital transformation portfolio
