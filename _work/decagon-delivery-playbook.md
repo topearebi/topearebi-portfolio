@@ -3,7 +3,7 @@ layout: post
 type: case-study
 title: "Designing Quality Into a Programme: The Decagon Capstone Playbook"
 description: "Case study: how I turned an engineering academy's inconsistent capstone programme into a repeatable one, with a playbook and runbook built from past cohorts, so squads of engineers delivered working MVPs to a fixed deadline and demoed them to employers."
-order: 4
+order: 5
 flagship: true
 date: 2026-12-06 09:00:00 -0000
 categories: [delivery, edtech, programme-design]

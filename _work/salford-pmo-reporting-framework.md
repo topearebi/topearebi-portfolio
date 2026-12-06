@@ -3,7 +3,7 @@ layout: post
 type: case-study
 title: "From Status Summaries to Decisions: A Reporting Framework for a £4M+ Digital Portfolio"
 description: "Case study: how I replaced inconsistent, summary-style reporting across a university's digital portfolio with an action-based framework that shows cause and impact and tells programme managers and executives exactly what delivery managers need from them."
-order: 4
+order: 6
 flagship: false
 date: 2026-12-06 09:00:00 -0000
 categories: [governance, reporting, higher-education]

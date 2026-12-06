@@ -83,4 +83,5 @@ Good decisions rest on evidence that agrees across sources, and where sources co
 ## Related
 
  * Previous: [Rebuilding a Construction Marketplace in 90 Days](/work/cutstruct-platform-rebuild/)
+ * Next: [From Materials to the Whole Job: Labour and Escrow Integrations](/work/cutstruct-labour-escrow-integrations/)
  * Other work: [Readover](/projects/readover/), [Reflex](/projects/reflex/), [Rally](/projects/rally/), [Hub](/projects/hub/)
