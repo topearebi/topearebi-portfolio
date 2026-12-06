@@ -14,7 +14,7 @@ categories: [delivery, data-migration, higher-education]
  * **My Role:** Delivery manager for the Timetabling Replacement workstream, within a £4M+ digital portfolio. I reported to the Programme Manager and had no line authority over the architects, schools or supplier, so I worked through plans, options and evidence.
  * **Timeline:** During my role at Salford, January 2025 to July 2026
  * **Programme:** Timetabling Replacement (TimeEdit), a programme of over £2M, serving four academic schools and 25,000+ staff and students
- * **Tools:** MS Project, RAID logs, programme board packs, monthly spend tracking
+ * **Tools:** MS Project, RAID logs, programme board packs, purchase orders and monthly spend reporting
 
 ## At a glance
 
@@ -63,24 +63,24 @@ The interim fix was a workaround, with a defined end: the second phase was plann
 
 ## Governing the money and the risk
 
-I tracked spend monthly and reported it against budget, with a forecast to completion, to the programme board. The budget finished on target. I kept the RAID log current, with dependencies, owners and dates, and reported risks and decisions through the programme's regular board packs.
+Finance held the budget. My part was day-to-day spend control: I challenged supplier quotes, raised purchase orders, checked supplier invoices against them and reported spend to finance. I also reported spend monthly against budget, with a forecast to completion, to the programme board. The budget finished on target. I kept the RAID log current, with dependencies, owners and dates, and reported risks and decisions through the programme's regular board packs.
 
 ## Results
 
  * **Live on time, with no disruption at term start.**
  * **Budget finished on target**, with spend reported monthly against budget and a forecast to completion.
- * **Three of four schools moved fully onto the new system.** The fourth ran a hybrid model.
+ * **Three of four schools moved fully onto the new system.** The fourth ran a hybrid model, because a standard operating procedure and new ways of working could not be agreed across all of its units before launch.
  * **A phased plan agreed by executives, the timetabling lead and the supplier**, with the migration window negotiated with the supplier.
  * **A defined route off the workaround:** a planned second-phase clean-up, so the manual mapping was a bridge, not a permanent cost.
 
 ## What I owned, and what I did not
 
-I owned the plan, the options and trade-offs, the negotiation of the migration window, the dependency and risk tracking, the plan for the second phase, and the monthly spend reporting. The architects designed the data transformation, subject experts in the schools built and checked the mapping, and the supplier configured TimeEdit. I did not build any of it. I made sure the right people had a clear plan, the risks were visible, and decisions were made with the trade-offs in front of them.
+I owned the plan, the options and trade-offs, the negotiation of the migration window, the dependency and risk tracking, the plan for the second phase, and day-to-day spend control and reporting (finance held the budget itself). The architects designed the data transformation, subject experts in the schools built and checked the mapping, and the supplier configured TimeEdit. I did not build any of it. I made sure the right people had a clear plan, the risks were visible, and decisions were made with the trade-offs in front of them.
 
 ## Limits of this study
 
  * The second phase was due to complete after I left Salford, so this study covers its planning, not its execution.
- * The fourth school stayed on a hybrid model. I do not state here why.
+ * The fourth school stayed on a hybrid model because a standard operating procedure and new ways of working could not be agreed across all of its units before launch.
  * "No disruption at term start" is my own account of go-live, not an independent measure.
 
 ## What I would do differently
