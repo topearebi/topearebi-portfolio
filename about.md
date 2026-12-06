@@ -12,7 +12,7 @@ I am a product and project manager. I take digital products and programmes from 
 * **Cutstruct (Techstars Toronto '23).** I led a team of 11 to rebuild a construction marketplace's platform in 90 days, and led the customer research behind its retail service. The company has since won awards and recognition, captured real market share against competitors, and is today one of the leading property-technology marketplaces in Nigeria. That is the company's achievement over a longer period than my time there.
 * **University of Salford.** As IT Delivery Manager, I owned delivery of workstreams within a £4M+ digital portfolio, including a timetabling migration that went live on time with the budget finishing on target, and a reporting framework that other programmes adopted.
 * **Decagon Institute.** I trained 100+ engineers to deliver MVPs and wrote the delivery playbook that became the programme's official guide.
-* **Now.** I work on a government estates programme.
+* **DWP Estates (current).** As Programme Manager in Workplace Transformation, I work on new jobcentres, from design to handover.
 
 My detailed case studies are under [Work]({{ '/work/' | relative_url }}).
 
@@ -24,7 +24,7 @@ My detailed case studies are under [Work]({{ '/work/' | relative_url }}).
 
 ### Building with AI
 
-I specify and direct AI coding tools to build my own products, and I review what they produce. You can see four of them under [Projects]({{ '/projects/' | relative_url }}). My MSc research was on AI knowledge management systems, and it is an area I intend to keep researching.
+I specify and direct AI coding tools to build my own products, and I review what they produce. You can see four of them under [Projects]({{ '/projects/' | relative_url }}). My MSc dissertation at the University of Salford was titled "Artificial Intelligence and Knowledge Management Systems", and it is an area I intend to keep researching.
 
 ### Credentials
 

@@ -10,7 +10,7 @@ permalink: /writing/eko-hotels-digitisation/
 
  * **Project Type:** Operational Transformation & Digital Migration
  * **Organization:** Eko Hotels and Suites (Largest hospitality brand in West Africa)
- * **My Role:** HR Intern & Systems Initiative Lead
+ * **My Role:** Human Resources Officer
  * **Tools Used:** Advanced Excel (Data Arrays, Cross-Referencing Formulas, VLOOKUP/INDEX-MATCH architecture), Physical Archival Schemas
 
 ## 1. The Challenge & Context

@@ -10,7 +10,7 @@ I am glad to hear from people working on interesting problems. If you are hiring
 ### Get in Touch
 
 The most direct way to reach me is by email:
-**[hi@topearebi.com](mailto:hi@topearebi.com)**
+**[topearebi@gmail.com](mailto:topearebi@gmail.com)**
 
 I aim to respond within 48 hours during a standard business week. You can also find me on <a href="https://www.linkedin.com/in/topearebi" target="_blank" rel="noopener"><strong>LinkedIn</strong></a>, and download my CV as a <a href="{{ '/assets/TemitopeArebiCV.pdf' | relative_url }}" download>PDF</a>.
 
