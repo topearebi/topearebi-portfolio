@@ -574,6 +574,15 @@ h1, h2, h3, h4 {
   text-underline-offset: 2px;
 }
 
+/* Case-study figures and metric strip */
+.post-content figure { margin: 2rem 0; }
+.post-content figure img { max-width: 100%; height: auto; border: 1px solid var(--hairline); border-radius: 6px; display: block; }
+.post-content figcaption { font-family: var(--mono); font-size: 0.8rem; color: var(--ink-muted); margin-top: 0.5rem; }
+.post-content table { width: 100%; border-collapse: collapse; margin: 1.5rem 0; font-size: 0.95rem; }
+.post-content th, .post-content td { text-align: left; padding: 0.5rem 0.75rem; border-bottom: 1px solid var(--hairline); vertical-align: top; }
+.post-content th { font-family: var(--mono); font-size: 0.8rem; color: var(--ink-muted); font-weight: 600; }
+.post-content blockquote { margin: 1.5rem 0; padding-left: 1rem; border-left: 3px solid var(--hairline); color: var(--ink-muted); }
+
 .post-navigation {
   margin-top: 4rem;
   padding-top: 1.5rem;
