@@ -52,7 +52,7 @@ For the budget, I managed up to £500,000 of IT spend and kept forecasts within 
 ## Results
 
  * **An MVP in three weeks** and **a usable version 2 within three months**, against about a year for version 1.
- * **A platform that supported Cutstruct's place in Techstars Toronto '23**, alongside the company's new retail service (covered in the next case study).
+ * **A platform that supported Cutstruct's place in Techstars Toronto '23**, alongside the company's new retail service (covered in the [next case study](/writing/cutstruct-retail-onboarding/)).
  * **Phased releases with review gates**, so the most valuable features reached customers first and leaders could check progress at set points.
 
 I have not claimed the revenue and user growth in this study. That growth came from version 2 together with a separate retail service, so I cover it where I can show what each part contributed.
@@ -71,5 +71,5 @@ The 90 days were not met by working longer. They were met by seeing problems ear
 
 ## Related
 
- * Next: how the retail service and onboarding redesign grew the business (coming soon)
+ * Next: [Finding the Underserved Buyer: A Retail Service and Onboarding Redesign](/writing/cutstruct-retail-onboarding/)
  * Other work: [Readover](/writing/readover/), [Reflex](/writing/reflex/), [Rally](/writing/rally/), [Hub](/writing/hub/)
