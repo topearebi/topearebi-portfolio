@@ -597,3 +597,8 @@ h1, h2, h3, h4 {
   .site-nav { flex-wrap: wrap; gap: 1rem; }
   .workstream-card { padding: 1.25rem; }
 }
+
+/* Case-study figure layouts */
+.figure-row { display: flex; gap: 1rem; flex-wrap: wrap; margin: 2rem 0; }
+.figure-row figure { flex: 1 1 240px; margin: 0; }
+.figure-narrow { max-width: 320px; }
