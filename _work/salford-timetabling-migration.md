@@ -2,7 +2,7 @@
 layout: post
 type: case-study
 title: "Migrating Timetabling Data Without Disrupting Term Start: A Manual Bridge and a Permanent Fix"
-description: "Case study: how I helped a university replace its timetabling system on a fixed date when the new supplier's system could not read the old data, by agreeing a phased minimum valuable product and splitting the data problem into an interim fix and a permanent one."
+description: "Case study: how I helped a university replace its timetabling system on a fixed date when TimeEdit, the new system, could not read the old data, by agreeing a phased minimum valuable product, negotiating the migration window with the supplier, and splitting the data problem into an interim fix and a permanent one."
 order: 3
 flagship: true
 date: 2026-12-06 09:00:00 -0000
@@ -13,19 +13,19 @@ categories: [delivery, data-migration, higher-education]
  * **Organization:** University of Salford, Digital IT & Change Delivery
  * **My Role:** Delivery manager for the Timetabling Replacement workstream, within a £4M+ digital portfolio. I reported to the Programme Manager and had no line authority over the architects, schools or supplier, so I worked through plans, options and evidence.
  * **Timeline:** During my role at Salford, January 2025 to July 2026
- * **Programme:** Timetabling Replacement, part of a £2M+ programme, serving four academic schools and 25,000+ staff and students
+ * **Programme:** Timetabling Replacement (TimeEdit), a programme of over £2M, serving four academic schools and 25,000+ staff and students
  * **Tools:** MS Project, RAID logs, programme board packs, monthly spend tracking
 
 ## At a glance
 
- * **Problem:** The new supplier's system could not read course and module data from the university's old systems, and the term start date could not move.
- * **What I did:** Reframed the goal from a fast MVP to a "minimum valuable product" that executives, schools and the supplier could all agree. Planned the data integrations with the architects up front, found the course-data problem early, and split it into an interim fix and a permanent one.
- * **Result:** The migration went live on time with no disruption at term start. Three of four schools moved fully onto the new system, and the fourth ran a hybrid model.
+ * **Problem:** TimeEdit, the new timetabling system, could not read course and module data from the university's old systems, and the term start date could not move.
+ * **What I did:** Reframed the goal from a fast MVP to a "minimum valuable product" that executives, schools and the supplier could all agree. Negotiated the migration window with the supplier, planned the data integrations with the architects up front, found the course-data problem early, and split it into an interim fix and a permanent one (which I planned).
+ * **Result:** The migration went live on time with no disruption at term start, and the budget finished on target. Three of four schools moved fully onto the new system, and the fourth ran a hybrid model.
  * **Lesson:** Separate what keeps the service running from what fixes the cause.
 
-| Go-live | Schools fully migrated | Programme | People served |
+| Go-live | Schools fully migrated | Programme budget | People served |
 | --- | --- | --- | --- |
-| On time, no disruption at term start | 3 of 4 (the fourth on a hybrid model) | £2M+ | 25,000+ staff and students |
+| On time, no disruption at term start | 3 of 4 (the fourth on a hybrid model) | Over £2M, finished on target | 25,000+ staff and students |
 
 ## The situation
 
@@ -42,45 +42,46 @@ To make that concrete I did four things:
  * Mapped the high-risk timetabling windows in each school's calendar.
  * Set out phased-release options with the trade-offs of each, so the choice was visible, not assumed.
  * Listed dependencies with owners and dates.
- * Flagged that the planned migration sat too close to term start.
+ * Flagged that the planned migration sat too close to term start, then negotiated the migration window with the supplier.
 
-The result was a phased plan that executives, the timetabling lead and the supplier all agreed. It replaced three competing expectations with one shared plan.
+The result was a phased plan that executives, the timetabling lead and the supplier all agreed, with a migration window I had negotiated with the supplier. It replaced three competing expectations with one shared plan.
 
 ## Step two: find the data problem early
 
 No standard data format existed between the old systems and the new one. I planned the data integrations up front with the architects. The architects designed the data transformations. My part was making sure the risk was planned, owned and tracked before it could hit the critical path.
 
-That planning exposed a specific problem: the new supplier's system could not read course and module data from the old systems. Term start was fixed. The data had to be right.
+That planning exposed a specific problem: TimeEdit could not read course and module data from the old systems. Term start was fixed. The data had to be right.
 
 ## Step three: split the problem in two
 
 A full data clean-up could not be finished before the fixed date, so it could not be the only plan. I split the problem:
 
  * **Interim fix:** a manual mapping table, built with subject experts from the schools, to translate course and module data into a form the new system could use. This kept the service running at term start.
- * **Permanent fix:** a second phase with a full data clean-up, with checks by the schools and metadata verified by hand, so that the manual mapping would not need to continue.
+ * **Permanent fix:** a second phase with a full data clean-up, with checks by the schools and metadata verified by hand, so that the manual mapping would not need to continue. I planned this phase. It was due to complete after I left Salford, so I do not describe how it was carried out.
 
-The interim fix was a workaround, with a defined end: the second phase existed to remove it.
+The interim fix was a workaround, with a defined end: the second phase was planned to remove it.
 
 ## Governing the money and the risk
 
-I tracked spend monthly and reported it against budget, with a forecast to completion, to the programme board. I kept the RAID log current, with dependencies, owners and dates, and reported risks and decisions through the programme's regular board packs.
+I tracked spend monthly and reported it against budget, with a forecast to completion, to the programme board. The budget finished on target. I kept the RAID log current, with dependencies, owners and dates, and reported risks and decisions through the programme's regular board packs.
 
 ## Results
 
  * **Live on time, with no disruption at term start.**
+ * **Budget finished on target**, with spend reported monthly against budget and a forecast to completion.
  * **Three of four schools moved fully onto the new system.** The fourth ran a hybrid model.
- * **A phased plan agreed by executives, the timetabling lead and the supplier.**
- * **A defined route off the workaround:** the second-phase clean-up, so the manual mapping was a bridge, not a permanent cost.
+ * **A phased plan agreed by executives, the timetabling lead and the supplier**, with the migration window negotiated with the supplier.
+ * **A defined route off the workaround:** a planned second-phase clean-up, so the manual mapping was a bridge, not a permanent cost.
 
 ## What I owned, and what I did not
 
-I owned the plan, the options and trade-offs, the dependency and risk tracking, and the monthly spend reporting. The architects designed the data transformation, subject experts in the schools built and checked the mapping, and the supplier configured its own system. I did not build any of it. I made sure the right people had a clear plan, the risks were visible, and decisions were made with the trade-offs in front of them.
+I owned the plan, the options and trade-offs, the negotiation of the migration window, the dependency and risk tracking, the plan for the second phase, and the monthly spend reporting. The architects designed the data transformation, subject experts in the schools built and checked the mapping, and the supplier configured TimeEdit. I did not build any of it. I made sure the right people had a clear plan, the risks were visible, and decisions were made with the trade-offs in front of them.
 
 ## Limits of this study
 
- * I tracked spend and reported it to the board, but I do not claim the programme finished within budget. I have not confirmed that outcome, so I leave it out.
- * The fourth school stayed on a hybrid model. I do not state here why, or whether the second phase later moved it fully.
- * "No disruption at term start" is my own account of go-live and rests on my own reporting, not on an independent measure.
+ * The second phase was due to complete after I left Salford, so this study covers its planning, not its execution.
+ * The fourth school stayed on a hybrid model. I do not state here why.
+ * "No disruption at term start" is my own account of go-live, not an independent measure.
 
 ## What I would do differently
 
