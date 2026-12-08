@@ -13,7 +13,7 @@ categories: [delivery, edtech, programme-design]
 
  * **Project Type:** Delivery programme design and product coaching
  * **Organization:** Decagon Institute, an engineering academy
- * **My Role:** Product manager. I ran cohorts of the capstone programme, wrote its playbook and runbook, and line managed two associate product managers. I reported to the Head of Product, within a team of 7.
+ * **My Role:** Senior Product Manager. I ran cohorts of the capstone programme, wrote its playbook and runbook, and line managed two associate product managers. I reported to the Head of Product, within a team of 7.
  * **Timeline:** April 2022 to July 2023
  * **Scale:** Cohorts of up to 20 engineers, building MVPs in squads for live demos to companies
  * **Tools:** Jira, Scrum ceremonies (stand-ups, sprint planning, reviews, retrospectives)
@@ -72,7 +72,7 @@ On one pilot, gated monitoring showed at week three that it was off track. I rep
 
 I owned the playbook and runbook, the running of my cohorts, the issue log and the coaching of my squads. The engineers built the products, and mentors and programme staff worked with the squads. I did not write their code. I made sure the standard existed, was visible and was followed.
 
-## Limits of this study
+## Scope notes
 
  * **I do not quote a completion-rate figure.** I cannot yet stand behind a precise one, so I leave it out.
  * **I describe the hackathon contribution as mentoring.** I did not build or pitch those products.
