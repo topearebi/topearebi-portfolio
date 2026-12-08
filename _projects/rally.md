@@ -10,18 +10,16 @@ date: 2026-12-06 09:00:00 -0000
 categories: [ai-product, product-management, pwa]
 ---
 
- * **Project Type:** Self-initiated consumer product (installable web app)
- * **My Role:** Product owner and designer. I set the interaction rules for ADHD-friendly focus, chose the serverless architecture and kept the backlog.
- * **Timeline:** May 2025 (first prototype), then September to October 2026 (three more versions)
- * **Status:** Live at [rally.topearebi.com](https://rally.topearebi.com); no automated tests
- * **Stack:** Plain HTML, CSS and ES modules, a Web Worker timer, peer-to-peer rooms with PeerJS (vendored)
+ * **Role:** Product Owner & Designer — set the ADHD-friendly interaction rules, chose the serverless P2P architecture, and maintained the backlog.
+ * **Timeline:** May 2025 (v1 prototype), September – October 2026 (v2 – current)
+ * **Status:** Live at [rally.topearebi.com](https://rally.topearebi.com)
+ * **Stack:** Plain HTML, CSS & ES modules, Web Worker timer, PeerJS (vendored)
 
 ## At a glance
 
  * **Problem:** Many people focus better with another person working nearby, called body doubling. Existing timers are solo, and shared rooms usually need accounts or a service.
  * **What I did:** Designed a Pomodoro-style timer with ADHD-friendly interaction rules, then removed its server so that friends can share a session directly between their browsers.
  * **Result:** Four versions and 69 commits. Used alone, the app makes no network requests at all; a room only contacts a broker to connect people, and nothing is stored anywhere.
- * **AI:** I did not keep specs or agent rules for this app, so I make no claim about a documented AI process.
 
 | Versions | Commits | Server code today | Network calls when used solo |
 | --- | --- | --- | --- |
@@ -51,7 +49,7 @@ The README states the principles the timer is built on:
 
 The decision with the clearest trade-off was the move away from a server. A server brings hosting, uptime and data-handling obligations. Peer-to-peer rooms give up central features such as shared rankings in exchange for a product with nothing to run and nothing stored.
 
-## Decisions and trade-offs
+## Key product decisions & trade-offs
 
  * **Time comes from the clock, not from counting ticks.** A phase stores its length, its elapsed time and the moment it started; elapsed time is always recomputed. A throttled background tab cannot make the timer drift.
  * **Star topology.** The host's browser is the hub for a room and every timer is linked to it. It is simple and predictable.
@@ -70,12 +68,11 @@ Unlike Readover, Reflex and Hub, this repository has no specs, agent rule files 
  * A progress ring in the browser tab's icon.
  * Installable and offline-capable.
 
-## Limits and next steps
+## Limits & next steps
 
- * **No automated tests.** This is the weakest quality position of the four apps. Timing and room sync are exactly what should be tested, and a room that fails midway is the worst outcome for a focus tool.
- * **My own backlog, which I have not built:** telling people nearby that I am busy; muting OS notifications; a metronome; prompts to move and drink water; session stats that persist across devices; favourite timers and a saved username; and a more noticeable alert than a single tone.
- * **An open question I logged:** whether a session survives the app being closed and reopened.
- * **No outside users yet.** I need two friends to try a room and tell me where it breaks.
+ * **No automated tests yet:** Timing accuracy and P2P room sync are the highest-risk paths—adding automated tests for both is the top quality priority.
+ * **Session recovery:** Verify whether an active session survives closing and reopening the app cleanly.
+ * **Backlog & live room testing:** Run live two-person room sessions to stress-test sync, then prioritise saved usernames/favourite timers, stronger end-of-session alerts, and cross-device session stats.
 
 ## Links
 
