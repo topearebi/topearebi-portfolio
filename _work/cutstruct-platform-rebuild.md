@@ -3,7 +3,9 @@ layout: post
 type: case-study
 title: "Rebuilding a Construction Marketplace in 90 Days: Delivery Under Pressure at Cutstruct"
 description: "Case study: how I took a pre-seed construction marketplace from a year-long first version to a usable second version in three months, after the product manager left mid-build, by owning product and delivery together and replanning into gated phases."
-order: 1
+order: 3
+role: "Lead Product Manager · Cutstruct Technology (Techstars Toronto '23) · Jul 2023 – Feb 2024"
+badge: "B2B Marketplace · 90-Day Rebuild"
 flagship: true
 date: 2026-12-06 09:00:00 -0000
 categories: [product-management, delivery, marketplace]

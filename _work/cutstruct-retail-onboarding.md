@@ -3,7 +3,9 @@ layout: post
 type: case-study
 title: "Finding the Underserved Buyer: A Retail Service and Onboarding Redesign at Cutstruct"
 description: "Case study: how customer research and competitor analysis led to a retail service for smaller construction buyers and an automated onboarding flow, alongside a platform rebuild that nearly doubled revenue in a quarter."
-order: 2
+order: 4
+role: "Lead Product Manager · Cutstruct Technology (Techstars Toronto '23) · Jul 2023 – Feb 2024"
+badge: "2× Quarterly Revenue · Onboarding"
 flagship: true
 date: 2026-12-06 09:00:00 -0000
 categories: [product-management, product-strategy, marketplace]

@@ -3,7 +3,9 @@ layout: post
 type: case-study
 title: "Migrating Timetabling Data Without Disrupting Term Start: A Manual Bridge and a Permanent Fix"
 description: "Case study: how I helped a university replace its timetabling system on a fixed date when TimeEdit, the new system, could not read the old data, by agreeing a phased minimum valuable product, negotiating the migration window with the supplier, and splitting the data problem into an interim fix and a permanent one."
-order: 4
+order: 1
+role: "IT Delivery Manager · University of Salford · Jan 2025 – Jul 2026"
+badge: "Higher Education · Term-Start Migration"
 flagship: true
 date: 2026-12-06 09:00:00 -0000
 categories: [delivery, data-migration, higher-education]

@@ -3,7 +3,9 @@ layout: post
 type: case-study
 title: "From Materials to the Whole Job: Labour and Escrow Integrations at Cutstruct"
 description: "Case study: how I took two partner integrations, a labour-hire service and escrow payments, from user pain points to adoption, so a construction materials marketplace could cover almost the whole construction job. Labour orders reached 250 a month within three months and refund disputes fell 80%."
-order: 3
+order: 5
+role: "Lead Product Manager · Cutstruct Technology (Techstars Toronto '23) · Jul 2023 – Feb 2024"
+badge: "Payments & Escrow · 80% Fewer Disputes"
 flagship: true
 date: 2026-12-06 09:00:00 -0000
 categories: [product-management, integrations, payments, marketplace]

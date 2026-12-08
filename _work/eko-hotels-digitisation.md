@@ -2,7 +2,10 @@
 layout: post
 type: case-study
 title: "Modernising HR Infrastructure: The Employee Records Digitisation Project"
-order: 9
+order: 7
+role: "Human Resources Officer · Eko Hotels & Suites"
+badge: "Operations · 2,400+ Records Digitised"
+description: "How I digitised 2,400+ paper employee records into a searchable system, cutting retrieval time from one to two days to seconds."
 date: 2020-09-30 09:00:00 -0000
 categories: [data-modelling, operations]
 permalink: /writing/eko-hotels-digitisation/

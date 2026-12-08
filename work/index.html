@@ -3,24 +3,44 @@ layout: default
 title: Work
 redirect_from:
   - /writing/cmp-integration/
-description: "Career case studies: product and delivery work in marketplaces, education technology and enterprise digital transformation."
+description: "Career case studies and delivery track record across UK Government, higher education, B2B marketplaces, and edtech."
 ---
 <div class="page-container">
     <header class="writing-intro">
         <h1 class="page-title">Work</h1>
         <p class="lead-text">
-            Product and delivery work from a Techstars-backed startup, an engineering academy and a £4M+ university digital portfolio. Each study states what I owned, what the numbers show and where they stop.
+            Product and programme delivery across UK Government workplace transformation, a £4M+ university digital portfolio, a Techstars-backed B2B marketplace, and edtech. Ordered reverse-chronologically.
         </p>
     </header>
 
     <section class="writing-list">
-        {% assign studies = site.work | where: "flagship", true | sort: "order" %}
-        {% for post in studies %}
         <article class="entry">
             <div class="entry-head">
-                <span class="entry-type entry-type--case-study">Case Study</span>
+                <span class="entry-type entry-type--case-study">UK Government · Current</span>
+            </div>
+            <h2 class="entry-title">Government Estates Workplace Transformation</h2>
+            <span class="role-tag">Programme Manager · DWP Estates, Workplace Transformation · Jul 2026 – Present</span>
+            <p class="entry-excerpt">Capital business case approved in about two months, and a single readiness plan aligned across ten business areas. Detail is limited because this is current work.</p>
+        </article>
+
+        {% assign studies = site.work | sort: "order" %}
+        {% for post in studies %}
+        {% if post.order == 7 %}
+        <article class="entry">
+            <div class="entry-head">
+                <span class="entry-type entry-type--case-study">Edtech · +35% Applications</span>
+            </div>
+            <h2 class="entry-title">Student Registration and Onboarding</h2>
+            <span class="role-tag">Product Manager · CareerHive · Mar 2020 – Apr 2022</span>
+            <p class="entry-excerpt">Cut student registration time from 15 minutes to 6 and lifted job applications per registered student by 35%.</p>
+        </article>
+        {% endif %}
+        <article class="entry">
+            <div class="entry-head">
+                <span class="entry-type entry-type--case-study">{{ post.badge | default: "Case Study" }}</span>
             </div>
             <h2 class="entry-title"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+            {% if post.role %}<span class="role-tag">{{ post.role }}</span>{% endif %}
             {% assign d = post.description | remove: "Case study: " %}
             <p class="entry-excerpt">{{ d | slice: 0 | upcase }}{{ d | slice: 1, 400 }}</p>
             <div class="entry-foot">
@@ -29,6 +49,4 @@ description: "Career case studies: product and delivery work in marketplaces, ed
         </article>
         {% endfor %}
     </section>
-
-    {% include more-work.html %}
 </div>
