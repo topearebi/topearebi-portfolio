@@ -13,7 +13,7 @@ categories: [product-management, integrations, payments, marketplace]
 
  * **Project Type:** Partner integrations and new marketplace capabilities (labour and payments)
  * **Organization:** Cutstruct Technology, a construction materials marketplace in the Techstars Toronto '23 cohort
- * **My Role:** Product manager. I owned both integrations from idea to adoption: finding the problem, building the case for approval, designing the integration with each partner, writing the user stories, testing, and planning the launch.
+ * **My Role:** Lead Product Manager. I owned both integrations from idea to adoption: finding the problem, building the case for approval, designing the integration with each partner, writing the user stories, testing, and planning the launch.
  * **Timeline:** During my time at Cutstruct, July 2023 to February 2024
  * **Partners:** A labour-hire partner, payment partners providing escrow, and third-party providers for identity verification and document storage
 
@@ -67,9 +67,8 @@ After launch I measured three things: whether labour orders flowed from our syst
 
 I owned both integrations from idea to adoption: the case for approval, the design with each partner, the user stories, the testing, the launch plan and the adoption measures. I did not run fulfilment, which the labour partner did, and engineers built the integrations. I did not write the payment partners' systems. My contribution was deciding what to build, how the pieces would connect, and whether it worked for customers.
 
-## Limits of this study
+## Scope notes
 
- * **I quote percentages and monthly orders, not the underlying counts.** The figures are from my own records.
  * **Several things moved at once.** The platform rebuild, the retail service and these integrations all landed in the same months, so I do not attribute the company's overall user and revenue growth to this work alone.
  * **I do not claim regulatory status.** KYC checks and signed trading agreements were part of the design. I am not describing a regulatory licence or audit.
 

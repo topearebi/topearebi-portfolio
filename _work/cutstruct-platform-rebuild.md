@@ -57,7 +57,6 @@ For the budget, I managed up to £500,000 of IT spend and kept forecasts within 
 
  * **An MVP in three weeks** and **a usable version 2 within three months**, against about a year for version 1.
  * **A platform that supported Cutstruct's place in Techstars Toronto '23**, alongside the company's new retail service (covered in the [next case study](/work/cutstruct-retail-onboarding/)).
- * **Where Cutstruct is now.** The company has since won awards and recognition and is today one of the leading property-technology marketplaces in Nigeria. That is the company's achievement over a far longer period than my eight months, so I give it as context, not as my result.
  * **Phased releases with review gates**, so the most valuable features reached customers first and leaders could check progress at set points.
 
 I have not claimed the revenue and user growth in this study. That growth came from version 2 together with a separate retail service, so I cover it where I can show what each part contributed.

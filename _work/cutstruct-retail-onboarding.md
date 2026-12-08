@@ -21,12 +21,12 @@ categories: [product-management, product-strategy, marketplace]
 
  * **Problem:** The business served large construction developments, but growth depended on showing investors a credible path to scale. Meanwhile, onboarding each customer took weeks of manual chasing.
  * **What I did:** Built a customer profile from client data, ran 50+ interviews, analysed six competitors and cross-checked everything against product analytics. The evidence pointed to two things: smaller buyers were underserved, and onboarding was too long and too manual.
- * **Result:** A retail service on existing infrastructure, and onboarding rebuilt as an automated process held entirely in the system. Alongside version 2 of the platform, weekly transaction value grew from ₦3–5m to nearly ₦20m and revenue nearly doubled in one quarter.
+ * **Result:** A retail service on existing infrastructure, and onboarding rebuilt as an automated process held entirely in the system. Alongside version 2 of the platform, weekly transaction value grew 4× (₦3–5m to nearly ₦20m) and revenue nearly doubled in one quarter.
  * **Lesson:** The strongest strategic case shows the cost of standing still, not just the benefit of change.
 
-| Customer interviews | Competitors analysed | Weekly transaction value | Active users |
+| Customer interviews | Competitors analysed | Weekly GMV | Active users |
 | --- | --- | --- | --- |
-| 50+ | 6 | ₦3–5m to nearly ₦20m | about 300 to about 750 |
+| 50+ | 6 | 4× (₦3–5m to ~₦20m) | about 300 to about 750 |
 
 ## The problem
 
@@ -62,7 +62,7 @@ I led the redesign with designers and developers. Onboarding moved from weeks of
 
 ## Results
 
- * **Weekly transaction value grew from ₦3–5m to nearly ₦20m**, and **revenue nearly doubled in one quarter**.
+ * **Weekly GMV grew 4× (₦3–5m to nearly ₦20m)**, and **revenue nearly doubled in one quarter**.
  * **Within seven to nine months, orders placed through the platform overtook manual entries.**
  * **Active users grew from about 300 to about 750.** Customers who had taken part in regular testing and interviews already knew the system at launch and kept returning, and users kept growing as features and integrations were added.
  * **Real market share against competitors.** Cutstruct captured a real share of its market while competitors were active. I do not quote a market-share figure here.
