@@ -10,10 +10,9 @@ date: 2026-12-06 09:00:00 -0000
 categories: [ai-product, product-management, pwa]
 ---
 
- * **Project Type:** Self-initiated consumer product (installable web app)
- * **My Role:** Product owner and sole decision-maker. I wrote the requirements, directed AI coding tools, reviewed their output and chose what shipped.
- * **Timeline:** September to October 2026 (four versions in about five weeks), in daily use since 11 October 2026
- * **Status:** Live at [readover.topearebi.com](https://readover.topearebi.com); architecture spec in draft
+ * **Role:** Product Owner — wrote the requirements and principles, directed AI coding workflows, audited every release, and decided what shipped.
+ * **Timeline:** September – October 2026 (4 versions in ~5 weeks) · in daily use since 11 October 2026
+ * **Status:** Live at [readover.topearebi.com](https://readover.topearebi.com) · in daily use
  * **Stack:** Plain ES modules (no build step), IndexedDB, GitHub API, service worker
 
 ## At a glance
@@ -47,7 +46,7 @@ Before extending the app, I wrote ten principles. Four did most of the work:
  * **Non-technical first, advanced second.** The first user I design for is someone who has never heard of Git.
  * **Never lose, never block, never ask.** Saves are queued and conflicts become copies, not overwrites.
 
-## Decisions and trade-offs
+## Key product decisions & trade-offs
 
  * **Rewrite after a post-mortem (v2 to v4).** My review of v2 found that the default "All Sources" view did not load, the feed "wasn't random", notes were rendered as unsanitised HTML while a broad-scope access token sat in browser storage, and the app loaded files from five outside hosts at runtime. I rewrote it with vendored libraries and one database. Later, I decided against another wholesale rewrite (D9) and chose incremental change.
  * **Cut a feature after using it.** I added saving web articles, then removed it. In real use, it captured only fragments of pages, and saving whole articles works against the point of the app.
@@ -75,18 +74,17 @@ I have not added AI summaries. In my own backlog I wrote that I could not see ho
  * Renaming a note rewrites links to it in a single commit.
  * Offline use, and local-first by default. You can start with nothing and move to GitHub later.
 
-## Quality and evidence
+## Quality & evidence
 
  * A chain of automated checks runs before each commit: an undefined-variable lint over 57 modules, a CSS lint, tests for installability and for cold boot, and 11 whole-suite tests that check 454 static and 40 dynamic imports. The suite runs in about three seconds.
  * An accessibility pass (axe and keyboard) at four screen widths for one release.
  * A fix in one day: on 18 October I logged that connecting Dropbox always created a duplicate connection; it was traced to a "ghost source" in the data and fixed the next day.
 
-## Limits and next steps
+## Limits & next steps
 
- * **No outside users yet.** The only evidence of use is mine. I have no evidence that the first target audience, non-technical people, has tried it.
- * **No real-browser tests.** My spec says so plainly: end-to-end tests do not exist and the DOM-simulation library is installed but unused. That is the next quality gap.
- * **Known bugs.** On 18 October I logged that dark mode was broken across screens and that highlights lacked a stage indicator in the feed.
- * **Next:** a drift check for the specs, then the editor workspace specified in the companion spec. I would run five interviews with non-technical note-takers before building more.
+ * **No real-browser E2E tests yet:** Automated checks cover imports, linting, installability, and cold boot, but end-to-end browser tests are still the next quality gap.
+ * **Known bugs:** Dark mode needs fixes across screens, and highlights need a garden-stage indicator in the feed.
+ * **Next:** Automated spec drift checks, the editor workspace specified in the companion spec, and five user interviews with non-technical note-takers before expanding scope further.
 
 ## Links
 
