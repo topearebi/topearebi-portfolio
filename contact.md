@@ -9,7 +9,7 @@ I am glad to hear from people working on interesting problems. Whether you are h
 
 ### Reach Me Directly
 
-* **Email:** [tope@topearebi.com](mailto:tope@topearebi.com) *(I aim to reply within one business day)*
+* **Email:** [tope@topearebi.com](mailto:tope@topearebi.com)
 * **LinkedIn:** <a href="https://www.linkedin.com/in/topearebi" target="_blank" rel="noopener">linkedin.com/in/topearebi &#8599;</a>
 * **CV:** <a href="{{ '/assets/TemitopeArebiCV.pdf' | relative_url }}" download>Download PDF &rarr;</a>
 
