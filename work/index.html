@@ -14,15 +14,6 @@ description: "Career case studies and delivery track record across UK Government
     </header>
 
     <section class="writing-list">
-        <article class="entry">
-            <div class="entry-head">
-                <span class="entry-type entry-type--case-study">UK Government · Current</span>
-            </div>
-            <h2 class="entry-title">Government Estates Workplace Transformation</h2>
-            <span class="role-tag">Programme Manager · DWP Estates, Workplace Transformation · Jul 2026 – Present</span>
-            <p class="entry-excerpt">Capital business case approved in about two months, and a single readiness plan aligned across ten business areas. Detail is limited because this is current work.</p>
-        </article>
-
         {% assign studies = site.work | sort: "order" %}
         {% for post in studies %}
         {% if post.order == 7 %}
