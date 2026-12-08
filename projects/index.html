@@ -22,7 +22,7 @@ description: "Personal tools I specify, architect, and ship end-to-end with AI c
             {% assign d = post.description | remove: "Case study: " %}
             <p class="entry-excerpt">{{ d | slice: 0 | upcase }}{{ d | slice: 1, 400 }}</p>
             <div class="entry-foot">
-                <a href="{{ post.url | relative_url }}" class="case-study-link">Read project &rarr;</a>{% if post.live_url %} &nbsp;&middot;&nbsp; <a href="{{ post.live_url }}" class="case-study-link" target="_blank" rel="noopener">Live app &#8599;</a>{% endif %}
+                <a href="{{ post.url | relative_url }}" class="case-study-link">Read project &rarr;</a>{% if post.live_url %}<a href="{{ post.live_url }}" class="case-study-link" target="_blank" rel="noopener">Live app &#8599;</a>{% endif %}
             </div>
         </article>
         {% endfor %}
