@@ -10,10 +10,9 @@ date: 2026-12-06 09:00:00 -0000
 categories: [ai-product, product-management, pwa]
 ---
 
- * **Project Type:** Self-initiated consumer product (installable web app)
- * **My Role:** Product owner. I defined the drill model, killed two over-built versions, set the rules for answer checking and accepted or rejected each build.
- * **Timeline:** December 2025 to October 2026 (three architectures; the current one built September to October 2026)
- * **Status:** Live at [reflex.topearebi.com](https://reflex.topearebi.com); known issues logged
+ * **Role:** Product Owner — defined the drill model and answer-checking rules, killed two over-built architectures, and accepted or rejected every build.
+ * **Timeline:** December 2025 – October 2026 (current architecture built September – October 2026)
+ * **Status:** Live at [reflex.topearebi.com](https://reflex.topearebi.com)
  * **Stack:** Plain ES modules, `node --test`, localStorage, GitHub sync, service worker
 
 ## At a glance
@@ -44,7 +43,7 @@ Most flashcard tools score you on how you feel about a card: flip, think, rate. 
 
 The decision I would repeat: stop and rebuild when the architecture was fighting the product, instead of patching it.
 
-## Decisions and trade-offs
+## Key product decisions & trade-offs
 
  * **One canonical answer per card.** Checking "never accepts a different word; it only forgives how you type the right one". It tolerates accents, tone numbers in pinyin, and optional vowel marks, and nothing else. This keeps the drill honest.
  * **No word-splitting library.** Chinese has no spaces, and a segmentation library would add more than a megabyte. Deck authors put spaces between words instead. The trade is a small authoring burden for a fast, offline app.
@@ -70,17 +69,16 @@ Five practice modes. I replaced internal codenames with plain names, and decks o
 
 There is also a spreadsheet-style deck editor, GitHub sync with merging, and a service worker for offline use.
 
-## Quality and evidence
+## Quality & evidence
 
  * 11 automated suites cover the answer checker, datasets and Unicode, cloze logic, routes, audio, the lockdown mode and visual contracts. My design log records 119 passing; a static count of the files finds 114, so I treat the log's figure as approximate.
  * The design log records trade-offs one per section, with known debt (for example, switching to the browser's word-segmenter when support allows).
 
-## Limits and next steps
+## Limits & next steps
 
- * **Tests that passed while the product failed.** In my 19 October review, kid mode did not respond to taps on a real phone, although its lockdown tests passed. They test a simulated page, not a device. My next step is a real-browser smoke test for every mode.
- * **Unclear modes.** My own note says it plainly: "Even I don't remember what all 5 modes do." Each mode needs a three-to-five-word description, and decks should show which modes they support.
- * **Other open items.** Voice playback has no off switch and plays on the home screen. The deck management screen is hard to use. Demo decks stopped loading.
- * **No outside users.** I am the only learner so far. Next: ask two other learners to run a ten-minute session and watch where they hesitate.
+ * **Real-device testing gap:** Automated suites run on a simulated DOM—kid mode passed its lockdown tests yet failed to respond to taps on a real phone. Next step: a real-browser smoke test for every mode.
+ * **Mode discoverability:** The five practice modes need 3–5 word descriptions, and decks should surface which modes they support.
+ * **Open fixes & validation:** Add a voice-playback toggle, simplify deck management, restore demo decks, and run ten-minute usability sessions with two other learners to watch where they hesitate.
 
 ## Links
 
