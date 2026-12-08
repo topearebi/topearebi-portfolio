@@ -81,11 +81,10 @@ Finance held the budget. My part was day-to-day spend control: I challenged supp
 
 I owned delivery of the workstream: the plan, the options and trade-offs, the negotiation of the migration window, the dependency and risk tracking, the plan for the second phase, and day-to-day spend control and reporting (finance held the budget itself). The architects designed the data transformation, subject experts in the schools built and checked the mapping, and the supplier configured TimeEdit. I did not build any of it. I made sure the right people had a clear plan, the risks were visible, and decisions were made with the trade-offs in front of them.
 
-## Limits of this study
+## Scope notes
 
  * The second phase was due to complete after I left Salford, so this study covers its planning, not its execution.
  * The fourth school stayed on a hybrid model because a standard operating procedure and new ways of working could not be agreed across all of its units before launch.
- * "No disruption at term start" is my own account of go-live, not an independent measure.
 
 ## What I would do differently
 
@@ -97,5 +96,6 @@ When a fixed date meets a problem that cannot be fully solved in time, the usefu
 
 ## Related
 
- * Previous: [Finding the Underserved Buyer: A Retail Service and Onboarding Redesign](/work/cutstruct-retail-onboarding/)
+ * Previous: [Government Estates Workplace Transformation](/work/dwp-workplace-transformation/)
+ * Next: [From Status Summaries to Decisions: A Reporting Framework for a £4M+ Digital Portfolio](/work/salford-pmo-reporting-framework/)
  * More work: [All case studies](/work/)

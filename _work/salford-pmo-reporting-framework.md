@@ -60,10 +60,9 @@ The framework followed four principles.
 
 I owned the design of the framework, the update format, the cadence, and the stakeholder register. Workstream leads wrote their own updates, and the data came from the project and service-management tools the teams already used. I had no line authority over the people I was asking to change how they reported, so the framework only worked if it was worth using.
 
-## Limits of this study
+## Scope notes
 
- * **I have not measured the improvement.** The gains in escalation speed, clarity and meeting effectiveness are my own account, based on how the reports were used. I did not record a before-and-after figure, and I do not claim one. Evidence I can point to is adoption by other programmes.
- * **No outside quote yet.** I would like to add a line from a programme manager or sponsor on what changed for them.
+ * The primary observable proof of impact is adoption by other strategic programmes and an expanded remit; I did not capture a formal before-and-after decision-latency baseline.
 
 ## What I would do differently
 
