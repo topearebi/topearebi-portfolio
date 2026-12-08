@@ -3,7 +3,9 @@ layout: post
 type: project
 title: "Rally: A Focus Timer for Working Alongside Friends, Without a Server"
 description: "Case study: a body-doubling focus timer designed with ADHD in mind, and how a product that started with a server ended up needing none."
-order: 3
+order: 4
+live_url: "https://rally.topearebi.com"
+badge: "Serverless P2P · 4 Versions"
 date: 2026-12-06 09:00:00 -0000
 categories: [ai-product, product-management, pwa]
 ---

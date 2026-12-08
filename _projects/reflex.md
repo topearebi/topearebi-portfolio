@@ -3,7 +3,9 @@ layout: post
 type: project
 title: "Reflex: Rapid Recall Drills, Rebuilt After Over-Engineering"
 description: "Case study: a language recall app that went through three architectures in ten months, what I learned about directing AI agents on heavy stacks, and why passing tests did not mean working software."
-order: 2
+order: 3
+live_url: "https://reflex.topearebi.com"
+badge: "3 Architectures · 11 Test Suites"
 date: 2026-12-06 09:00:00 -0000
 categories: [ai-product, product-management, pwa]
 ---

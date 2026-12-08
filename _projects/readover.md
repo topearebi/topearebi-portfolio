@@ -3,7 +3,9 @@ layout: post
 type: project
 title: "Readover: A Notes App Built for Re-Reading, Not Writing"
 description: "Case study: how I took a note-resurfacing PWA through four versions, a post-mortem and a rewrite, directing AI tools with specs and audits, and decided not to add AI summaries."
-order: 1
+order: 2
+live_url: "https://readover.topearebi.com"
+badge: "4 Versions · 14 Decisions"
 date: 2026-12-06 09:00:00 -0000
 categories: [ai-product, product-management, pwa]
 ---

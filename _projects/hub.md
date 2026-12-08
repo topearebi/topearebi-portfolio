@@ -3,7 +3,9 @@ layout: post
 type: project
 title: "Hub: Specifying a Local-First Launchpad for AI Coding Agents"
 description: "Case study: how I wrote a PRD, design system and rulebook for AI coding agents, ran a 60-gap production-readiness programme, and measured the result with tests, Lighthouse and accessibility audits."
-order: 4
+order: 1
+live_url: "https://topearebi.github.io/hub/"
+badge: "PRD · 60-Gap Audit · 333 Tests"
 date: 2026-12-06 09:00:00 -0000
 categories: [ai-product, product-management, pwa]
 ---

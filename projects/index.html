@@ -1,13 +1,13 @@
 ---
 layout: default
 title: Projects
-description: "Products I specify and direct AI coding tools to build: Readover, Reflex, Rally and Hub. Personal projects, not employer work."
+description: "Personal tools I specify, architect, and ship end-to-end with AI coding workflows: Hub, Readover, Reflex, and Rally."
 ---
 <div class="page-container">
     <header class="writing-intro">
         <h1 class="page-title">Projects</h1>
         <p class="lead-text">
-            Alongside my career work, I build my own products with AI coding tools. I write the specs and rules, review what the agents produce and decide what ships. These are personal projects, not employer work, and each page says what it has and has not been tested with. My MSc dissertation at the University of Salford was on artificial intelligence and knowledge management systems.
+            Alongside my career work, I specify, architect, and ship personal tools end-to-end with AI coding workflows—writing the PRDs and rules, auditing what agents produce, and deciding what ships. These are personal builds separate from my employer work, and each case study documents the trade-offs, test coverage, and limits.
         </p>
     </header>
 
@@ -16,13 +16,13 @@ description: "Products I specify and direct AI coding tools to build: Readover, 
         {% for post in apps %}
         <article class="entry">
             <div class="entry-head">
-                <span class="entry-type entry-type--project">Project</span>
+                <span class="entry-type entry-type--project">{{ post.badge | default: "Project" }}</span>
             </div>
             <h2 class="entry-title"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
             {% assign d = post.description | remove: "Case study: " %}
             <p class="entry-excerpt">{{ d | slice: 0 | upcase }}{{ d | slice: 1, 400 }}</p>
             <div class="entry-foot">
-                <a href="{{ post.url | relative_url }}" class="case-study-link">Read project &rarr;</a>
+                <a href="{{ post.url | relative_url }}" class="case-study-link">Read project &rarr;</a>{% if post.live_url %} &nbsp;&middot;&nbsp; <a href="{{ post.live_url }}" class="case-study-link" target="_blank" rel="noopener">Live app &#8599;</a>{% endif %}
             </div>
         </article>
         {% endfor %}
